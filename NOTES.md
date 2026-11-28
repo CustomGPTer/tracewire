@@ -1,7 +1,6 @@
-Tracewire 1.0.2 only starts watching when you open it, and tells you first if another VPN is on.
+Tracewire 1.0.3 finishes the TorusApps.com tie-in.
 
-- Tracewire no longer starts by itself after it updates or the phone restarts, so it can't switch off your other VPN (ExpressVPN, NordVPN and so on) without you knowing. If it was watching before, it starts again the next time you open it.
-- If another VPN is on when watching is about to start, a short note explains that Android allows only one VPN at a time and asks Start watching or Not now. The quick-settings tile and widget open the app to show the same note.
-- Settings: "Start again after a restart" is now "Start again when you open Tracewire".
+- Settings, About: Check for app updates now reads the signed list on torusapps.com when you tap it and says Update available when there is a newer Tracewire. New Website, More apps, Privacy policy and Email rows, and Developed by Jonathan Jackson.
+- Tracker and location list updates now download from torusapps.com (the old address had stopped working).
 
 Installs over the earlier version and keeps everything.
