@@ -1,0 +1,178 @@
+# Tracewire's own company/category labels, applied on top of the AdGuard companies database.
+# More specific names win (e.g. firebaselogging-pa.googleapis.com beats googleapis.com).
+# Categories: A = advertising, N = analytics, S = social, M = media, C = delivery network / hosting, V = app service
+# domain	company	category
+google.com	Google	V
+android.com	Google	V
+googleapis.com	Google	V
+gstatic.com	Google	C
+googleusercontent.com	Google	C
+gvt1.com	Google	C
+gvt2.com	Google	C
+gvt3.com	Google	C
+ggpht.com	Google	C
+1e100.net	Google	V
+firebaseinstallations.googleapis.com	Google	N
+firebaselogging-pa.googleapis.com	Google	N
+firebase-settings.crashlytics.com	Google	N
+crashlyticsreports-pa.googleapis.com	Google	N
+app-measurement.com	Google	N
+play.googleapis.com	Google	V
+play-lh.googleusercontent.com	Google	C
+adservice.google.com	Google	A
+pagead2.googlesyndication.com	Google	A
+googleads.g.doubleclick.net	Google	A
+youtube.com	Google	M
+googlevideo.com	Google	M
+ytimg.com	Google	M
+facebook.com	Meta	S
+fbcdn.net	Meta	C
+graph.facebook.com	Meta	N
+connect.facebook.net	Meta	N
+an.facebook.com	Meta	A
+instagram.com	Meta	S
+cdninstagram.com	Meta	C
+whatsapp.net	Meta	V
+whatsapp.com	Meta	V
+messenger.com	Meta	S
+threads.net	Meta	S
+tiktok.com	ByteDance (TikTok)	S
+tiktokv.com	ByteDance (TikTok)	S
+tiktokcdn.com	ByteDance (TikTok)	C
+tiktokcdn-eu.com	ByteDance (TikTok)	C
+tiktokv.eu	ByteDance (TikTok)	S
+byteoversea.com	ByteDance (TikTok)	V
+ibytedtos.com	ByteDance (TikTok)	C
+ibyteimg.com	ByteDance (TikTok)	C
+bytedance.com	ByteDance (TikTok)	V
+pangle.io	ByteDance (TikTok)	A
+pangleglobal.com	ByteDance (TikTok)	A
+snapchat.com	Snap	S
+snap-dev.net	Snap	V
+sc-cdn.net	Snap	C
+sc-static.net	Snap	C
+x.com	X	S
+twitter.com	X	S
+twimg.com	X	C
+t.co	X	S
+reddit.com	Reddit	S
+redd.it	Reddit	C
+redditmedia.com	Reddit	C
+redditstatic.com	Reddit	C
+linkedin.com	Microsoft (LinkedIn)	S
+licdn.com	Microsoft (LinkedIn)	C
+pinterest.com	Pinterest	S
+pinimg.com	Pinterest	C
+telegram.org	Telegram	V
+t.me	Telegram	V
+discord.com	Discord	S
+discordapp.com	Discord	S
+discord.gg	Discord	S
+discordapp.net	Discord	C
+signal.org	Signal	V
+whispersystems.org	Signal	V
+zoom.us	Zoom	V
+apple.com	Apple	V
+icloud.com	Apple	V
+mzstatic.com	Apple	C
+samsung.com	Samsung	V
+samsungapps.com	Samsung	V
+samsungcloud.com	Samsung	V
+samsungcloudsolution.com	Samsung	V
+samsungcloudsolution.net	Samsung	V
+samsungosp.com	Samsung	V
+samsungdm.com	Samsung	V
+samsungqbe.com	Samsung	V
+samsungiotcloud.com	Samsung	V
+samsungelectronics.com	Samsung	V
+samsungads.com	Samsung	A
+samsungacr.com	Samsung	A
+bixbyllm.com	Samsung	V
+knoxattestation.com	Samsung	V
+xiaomi.com	Xiaomi	V
+mi.com	Xiaomi	V
+microsoft.com	Microsoft	V
+live.com	Microsoft	V
+office.com	Microsoft	V
+office.net	Microsoft	V
+outlook.com	Microsoft	V
+msn.com	Microsoft	M
+bing.com	Microsoft	V
+windows.net	Microsoft	C
+azureedge.net	Microsoft	C
+skype.com	Microsoft	V
+amazon.com	Amazon	V
+amazon.co.uk	Amazon	V
+media-amazon.com	Amazon	C
+ssl-images-amazon.com	Amazon	C
+amazonaws.com	Amazon	C
+cloudfront.net	Amazon	C
+amazon-adsystem.com	Amazon	A
+netflix.com	Netflix	M
+nflxvideo.net	Netflix	M
+nflxso.net	Netflix	C
+nflxext.com	Netflix	C
+spotify.com	Spotify	M
+scdn.co	Spotify	C
+spotifycdn.com	Spotify	C
+bbc.co.uk	BBC	M
+bbci.co.uk	BBC	M
+cloudflare.com	Cloudflare	C
+cloudflare-dns.com	Cloudflare	V
+fastly.net	Fastly	C
+akamaihd.net	Akamai	C
+akamaized.net	Akamai	C
+akamai.net	Akamai	C
+edgekey.net	Akamai	C
+edgesuite.net	Akamai	C
+dns.quad9.net	Quad9	V
+mozilla.org	Mozilla	V
+mozilla.com	Mozilla	V
+duckduckgo.com	DuckDuckGo	V
+openai.com	OpenAI	V
+chatgpt.com	OpenAI	V
+paypal.com	PayPal	V
+github.com	Microsoft (GitHub)	V
+githubusercontent.com	Microsoft (GitHub)	C
+dropbox.com	Dropbox	V
+waze.com	Google (Waze)	V
+uber.com	Uber	V
+deliveroo.co.uk	Deliveroo	V
+justeat.co.uk	Just Eat	V
+ebay.com	eBay	V
+ebay.co.uk	eBay	V
+sentry.io	Sentry	N
+appsflyer.com	AppsFlyer	N
+appsflyersdk.com	AppsFlyer	N
+adjust.com	Adjust (AppLovin)	N
+adjust.io	Adjust (AppLovin)	N
+branch.io	Branch	N
+app.link	Branch	N
+onesignal.com	OneSignal	V
+mixpanel.com	Mixpanel	N
+amplitude.com	Amplitude	N
+braze.com	Braze	N
+appboy.com	Braze	N
+segment.io	Twilio (Segment)	N
+segment.com	Twilio (Segment)	N
+newrelic.com	New Relic	N
+nr-data.net	New Relic	N
+bugsnag.com	Bugsnag	N
+datadoghq.com	Datadog	N
+applovin.com	AppLovin	A
+applvn.com	AppLovin	A
+unityads.unity3d.com	Unity	A
+unity3d.com	Unity	V
+ironsrc.mobi	Unity (ironSource)	A
+supersonicads.com	Unity (ironSource)	A
+vungle.com	Liftoff (Vungle)	A
+liftoff.io	Liftoff	A
+chartboost.com	Chartboost	A
+inmobi.com	InMobi	A
+mintegral.com	Mintegral	A
+rayjump.com	Mintegral	A
+moloco.com	Moloco	A
+criteo.com	Criteo	A
+taboola.com	Taboola	A
+outbrain.com	Outbrain	A
+scorecardresearch.com	Comscore	N

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tracewire</string>
+    <string name="widget_status_about">Live speed, blocked today and a start/stop button</string>
+    <string name="widget_small_about">Download speed at a glance; tap the mark to start or stop</string>
+    <string name="tile_label">Tracewire</string>
+</resources>
